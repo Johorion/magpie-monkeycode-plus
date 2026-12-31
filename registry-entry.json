@@ -1,0 +1,13 @@
+{
+  "package": "magpie-monkeycode-plus",
+  "name": "MonkeyCode Plus 与百智云",
+  "providers": [
+    "monkeycode",
+    "monkeycodeintl",
+    "baizhi"
+  ],
+  "summary": {
+    "en": "Connects magpie to MonkeyCode (China and international) and BaiZhiCloud. Each provider keeps its own accounts and billing; a successful BaiZhiCloud import or browser sign-in provisions the China-side MonkeyCode account in the background with no second click, deduplicated by uid and verified by read-back. The China site uses BaiZhiCloud SSO only; the international site stays independent (API key, password, desktop import, browser). Includes gateway request signing, curated model catalog with legacy aliases, response echo and SSE normalization, classified errors with Retry-After, account cooldowns, and optional check-in or daily credit claim disabled by default.",
+    "zh": "把 MonkeyCode 国内站、国际站与百智云接入 magpie。三家账号与计费各自独立；百智云本机导入或浏览器登录成功后会在后台自动开通国内站账号，按 uid 去重并回读校验，失败不影响登录。国内站只走百智云 SSO，国际站独立支持 API Key / 账号密码 / 本机导入 / 浏览器登录。提供网关请求签名、精选模型目录与旧 id 别名、响应回显归一、错误分类与账号冷却；自动签到与领积分默认关闭。"
+  }
+}
